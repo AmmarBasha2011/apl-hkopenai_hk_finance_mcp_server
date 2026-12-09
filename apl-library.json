@@ -1,20 +1,20 @@
 {
-  "name": "hkopenai_hk_finance_mcp_server",
-  "package": "hkopenai.hk_finance_mcp_server",
-  "version": "1.0.0",
-  "title": "مكتبة hkopenai_hk_finance_mcp_server — مكتبة hkopenai للغة APL للغة APL",
-  "description": "مكتبة hkopenai للغة APL. كلمات عربية للغة APL تلف حزمة hkopenai.",
-  "entry": "hkopenai_hk_finance_mcp_server_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hkopenai.hk_finance_mcp_server"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hkopenai_hk_finance_mcp_server"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hkopenai_hk_finance_mcp_server"
+ "name": "hkopenai_hk_finance_mcp_server",
+ "package": "hkopenai.hk_finance_mcp_server",
+ "version": "1.0.0",
+ "title": "مكتبة hkopenai_hk_finance_mcp_server للغة APL",
+ "description": "مكتبة hkopenai للغة APL. كلمات عربية للغة APL تلف حزمة hkopenai.",
+ "entry": "hkopenai_hk_finance_mcp_server_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hkopenai.hk_finance_mcp_server"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hkopenai_hk_finance_mcp_server"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hkopenai_hk_finance_mcp_server"
 }
